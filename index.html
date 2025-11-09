@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Animation Shots</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 2rem;
+      background-color: #111;
+      font-family: sans-serif;
+      color: white;
+      text-align: center;
+    }
+    h1 {
+      color: gold;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      justify-items: center;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    iframe {
+      width: 320px;
+      height: 568px;
+      border: none;
+      border-radius: 12px;
+    }
+    /* الصف التاني - الاتنين في النص */
+    .bottom-row {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      grid-column: 1 / -1;
+      margin-top: 1rem;
+    }
+    @media (max-width: 1000px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .bottom-row {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Animation Shots</h1>
+
+  <div class="grid">
+    <!-- الصف الأول -->
+    <iframe src="https://player.vimeo.com/video/1135069855?background=1&autoplay=1&loop=1&muted=1" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    <iframe src="https://player.vimeo.com/video/1135069884?background=1&autoplay=1&loop=1&muted=1" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    <iframe src="https://player.vimeo.com/video/1135069906?background=1&autoplay=1&loop=1&muted=1" allow="autoplay; fullscreen" allowfullscreen></iframe>
+
+    <!-- الصف الثاني (اتنين في النص) -->
+    <div class="bottom-row">
+      <iframe src="https://player.vimeo.com/video/1135074075?background=1&autoplay=1&loop=1&muted=1" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      <iframe src="https://player.vimeo.com/video/1135069942?background=1&autoplay=1&loop=1&muted=1" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    </div>
+  </div>
+
+</body>
+</html>
